@@ -1,0 +1,8 @@
+# scraped output, downloads, transcripts and reports never get published
+data/*
+!data/.gitkeep
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

@@ -1,0 +1,9 @@
+services:
+  scraper:
+    build: .
+    # data/ is mounted so reports, videos and transcripts land on the host
+    volumes:
+      - ./data:/app/data
+    # override at runtime, e.g.:
+    #   docker compose run --rm scraper <PAGE_ID> --country US --top-n 5
+    command: ["--help"]
